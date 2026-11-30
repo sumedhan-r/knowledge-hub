@@ -1,18 +1,14 @@
 # Observability Engineering
 
-Personal notes and practical examples for implementing observability in software projects.
+Personal knowledge notes on observability engineering. This repository contains documentation only; working code examples live in the `ai-software-engineering` repository under `reference/`.
 
 ## Repository Structure
 
 - **`knowledge/`** - Notes and concepts from 'Observability Engineering'
+  - `observability_engineering_overview.md` - Overview
   - `01_observability_engineering_foundation.md` - Foundational concepts
   - `02_observability_engineering_telemetry.md` - Telemetry principles
 
-- **`telemetry/`** - Python example project demonstrating telemetry implementation
-  - Shows best practices for traces, metrics, and logs
-  - Ready-to-use patterns for observability setup
-
-## Getting Started
-
-1. Read the knowledge notes to understand observability concepts
-2. Explore the `telemetry/` project for practical implementation examples
+- **`knowledge-v2/`** - Notes from the second edition of the book
+  - `observability_engineering_overview.md` - Overview
+  - `01_observability_engineering_foundation.md` - Foundational concepts
